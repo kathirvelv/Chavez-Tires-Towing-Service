@@ -25,10 +25,13 @@ export default function RatesPage() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ display: 'grid', gap: '2.5rem' }}>
+        <div
+          className="container"
+          style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}
+        >
           <RatesCalculator />
 
-          <div>
+          <div style={{ minWidth: 0 }}>
             <h2 className="section-title" style={{ marginBottom: '1.25rem' }}>
               {t.ratesSection.tableTitle}
             </h2>

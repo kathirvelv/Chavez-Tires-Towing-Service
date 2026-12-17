@@ -93,11 +93,13 @@ textarea {
 .eyebrow {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.45rem;
+  max-width: 100%;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--amber-400);
   background: rgba(245, 158, 11, 0.12);
@@ -159,13 +161,19 @@ textarea {
 }
 
 .top-status {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex: 1 1 auto;
   min-width: 0;
-  white-space: nowrap;
+}
+
+.top-status span:last-child {
+  display: block;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .pulse-dot {
@@ -510,9 +518,17 @@ textarea {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2.25rem;
   align-items: center;
+}
+
+.hero-grid > *,
+.split-showcase > *,
+.cards-grid-2 > *,
+.cards-grid-3 > *,
+.form-grid > * {
+  min-width: 0;
 }
 
 .hero-title {
@@ -546,8 +562,9 @@ textarea {
 
 .hero-metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
   gap: 0.9rem;
+  width: 100%;
   max-width: 620px;
 }
 
@@ -639,14 +656,14 @@ textarea {
 /* Equal-Height Card Grids */
 .cards-grid-3 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.35rem;
   align-items: stretch;
 }
 
 .cards-grid-2 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
   align-items: stretch;
 }
@@ -849,7 +866,11 @@ textarea {
 }
 
 .rates-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   background: var(--bg-surface);
@@ -1091,6 +1112,15 @@ textarea {
 
   .bilingual-pill-tag {
     display: none;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
   }
 }
 

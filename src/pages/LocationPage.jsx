@@ -44,7 +44,10 @@ export default function LocationPage() {
       </section>
 
       <section className="section">
-        <div className="container" style={{ display: 'grid', gap: '2.5rem' }}>
+        <div
+          className="container"
+          style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}
+        >
           <LocationMapPanel />
 
           <div className="panel-card">
