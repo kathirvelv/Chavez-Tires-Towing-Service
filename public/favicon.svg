@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B0F17" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Tire outer ring with tread notches -->
+  <circle cx="32" cy="32" r="21" stroke="#F59E0B" stroke-width="5.5" stroke-dasharray="7 3.5" />
+  <circle cx="32" cy="32" r="15.5" fill="#131A26" stroke="#F8FAFC" stroke-opacity="0.22" stroke-width="1.5" />
+  <!-- Tow hook / shield emblem inside -->
+  <path
+    d="M35.5 19.5V27.5C35.5 30.2 33.8 31.8 31.5 32.5L29 33.3C26.7 34 25.5 35.8 25.5 38.2C25.5 41.4 28.1 44 31.5 44C34.9 44 37.5 41.4 37.5 38.2"
+    stroke="#F59E0B"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <circle cx="35.5" cy="19.5" r="2.6" fill="#EF4444" />
+  <!-- Highway chevron accent -->
+  <path d="M23 23.5L28 20L33 23.5" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
